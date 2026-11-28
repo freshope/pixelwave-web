@@ -14,7 +14,7 @@ export default function InvestNoteAccountDeletionPage() {
   return (
     <div className="wrap">
       <h1>계정 및 데이터 삭제 안내</h1>
-      <p className="updated">시행일: 2026년 5월 20일</p>
+      <p className="updated">시행일: 2026년 11월 28일</p>
 
       <p>
         <strong>앱 이름</strong>: 투자노트
@@ -45,7 +45,7 @@ export default function InvestNoteAccountDeletionPage() {
       </ol>
       <p>
         확정 즉시 서버에서 계정과 관련 데이터가 영구 삭제되며, 앱은 로그인
-        화면으로 이동합니다.
+        화면으로 이동합니다(게시판 글 본문 처리는 아래 4항 참조).
       </p>
 
       <h2>2. 앱 없이 웹으로 요청 (앱 미설치자용)</h2>
@@ -76,7 +76,10 @@ export default function InvestNoteAccountDeletionPage() {
         <li>이용자가 등록한 증권 계좌 정보</li>
         <li>거래 기록 (매수·매도 내역, 가격, 수량, 일자)</li>
         <li>매매 메모 및 복기 내용</li>
-        <li>이용자가 업로드한 거래내역 파일</li>
+        <li>
+          이용자가 업로드한 파일(거래내역서·제보 첨부·오류 신고 스크린샷)과
+          거래내역서 제보 글
+        </li>
       </ul>
 
       <h2>4. 일정 기간 보관되는 데이터</h2>
@@ -103,11 +106,21 @@ export default function InvestNoteAccountDeletionPage() {
             <td>해당 법령이 정한 기간</td>
             <td>전자상거래법 등 법령 준수</td>
           </tr>
+          <tr>
+            <td>
+              의견·오류 신고 게시글 제목·본문과 답변 (작성자 정보 삭제)
+            </td>
+            <td>서비스 운영 기간</td>
+            <td>문의·오류 처리 이력 관리</td>
+          </tr>
         </tbody>
       </table>
       <p>
         위 보관 데이터는 보관 기간이 지나면 자동으로 파기되며, 이용자를 다시
-        식별할 수 있는 형태로 결합되지 않습니다.
+        식별할 수 있는 형태로 결합되지 않습니다. 게시글 본문에 직접 입력한
+        내용의 삭제를 원하면{" "}
+        <a href="mailto:support@pixelwave.app">support@pixelwave.app</a> 으로
+        요청할 수 있습니다.
       </p>
 
       <hr />
